@@ -1,0 +1,27 @@
+/* h1{
+    border-style:solid ;
+    border-width: 3px;
+    border-color: rgb(50, 122, 122);
+    border-radius: 15px;
+} */
+ h1{
+    border: 3px solid rgb(152, 109, 57);
+    border-radius: 15px;
+    text-shadow: 1px 3px 3px rgb(197, 125, 43) ;
+ }
+ p{
+    border-bottom: 3px solid rgb(128, 55, 55);
+    border-top: 3px solid rgb(128, 55, 55);
+    border-left: 3px dotted rgb(128, 55, 55);
+    border-right: 3px dotted rgb(128, 55, 55);
+
+    border-radius: 6px;
+    
+ }
+
+ #box1{
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite;
+    box-shadow: 3px 3px 5px;
+ }

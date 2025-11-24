@@ -1,0 +1,19 @@
+body{
+    margin: 0px;
+}
+
+.box{
+    border: 5px solid rgb(69, 107, 116);
+    margin: auto;
+    font-size: 6em;
+    width: 250px;
+    height: 250px;
+    
+}
+#box1{
+    background-color: rgb(195, 159, 135);
+    
+}
+#box2{
+    background-color: blanchedalmond;
+}

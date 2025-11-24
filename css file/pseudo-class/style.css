@@ -1,0 +1,38 @@
+/* a:link{
+    color: blue;
+}
+a:hover{
+    color: rgb(157, 192, 228);
+    font-size: 1.1em;
+}
+a:active{
+    color: rgb(255, 0, 149);
+    font-size: 1.2em;
+}
+a:visited{
+    color: grey;
+} */
+
+
+li:hover{
+    background-color: bisque;
+}
+li:not(:hover){
+    background-color: rgb(105, 84, 178);
+}
+
+
+li:nth-child(odd){
+    background-color: blanchedalmond;
+}
+
+
+#greeting p{
+    background-color: burlywood;
+    padding: 10px;
+    display: none;
+}
+
+#greeting:hover p{
+    display: block;
+}

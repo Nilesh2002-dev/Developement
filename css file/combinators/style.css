@@ -1,0 +1,23 @@
+#containers{
+    border: 2px solid rgba(212, 165, 84, 0.951);
+}
+
+   /* decendent */
+#containers p{
+    background-color: rgb(255, 106, 0);
+}
+
+   /* child */
+#containers > p{ 
+    background-color: yellow;
+}
+
+    /* general sibling */
+#containers ~ p{
+    background-color: lch(73.65% 45.28 162.8);
+}
+
+      /* adjacent sibling */
+#containers + p{
+    background-color: lch(45.35% 61.58 295.61);
+}

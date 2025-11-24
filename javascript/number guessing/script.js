@@ -1,0 +1,1 @@
+const minNum = 1;

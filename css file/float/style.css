@@ -1,0 +1,18 @@
+body{
+    border: 4px solid rgb(182, 123, 40);
+    margin: 10px;
+    height: 100%;
+    overflow-wrap: hidden;
+}
+
+#img1{
+   
+    float: left;
+    margin-right: 10px;
+}
+#img2{
+    
+    float: left;
+    margin-right: 10px;
+    overflow: hidden;
+}
